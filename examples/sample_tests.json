@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "expected": 4,
+      "input": {
+        "numbers": [
+          3,
+          1,
+          4
+        ]
+      },
+      "name": "max_in_middle"
+    },
+    {
+      "expected": -2,
+      "input": {
+        "numbers": [
+          -5,
+          -2,
+          -9
+        ]
+      },
+      "name": "all_negative"
+    },
+    {
+      "expected": 7,
+      "input": {
+        "numbers": [
+          7
+        ]
+      },
+      "name": "single_element"
+    },
+    {
+      "expected": 5,
+      "input": {
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "name": "max_at_end"
+    },
+    {
+      "expected": 30,
+      "input": {
+        "numbers": [
+          10,
+          20,
+          30
+        ]
+      },
+      "name": "max_at_end_big"
+    },
+    {
+      "expected": null,
+      "input": {
+        "numbers": []
+      },
+      "name": "empty_list"
+    }
+  ],
+  "function": "find_max",
+  "task": "Return the largest number in a list of numbers."
+}

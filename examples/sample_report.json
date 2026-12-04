@@ -1,0 +1,118 @@
+{
+  "task": "Return the largest number in a list of numbers.",
+  "function": "find_max",
+  "solution": "examples/correct_solution.py",
+  "test_spec": "examples/sample_tests.json",
+  "git_commit": null,
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "score_percent": 100.0,
+  "pass_rate": "6/6",
+  "verdict": "Pass",
+  "duration_s": 0.28,
+  "static_analysis": {
+    "parse_error": null,
+    "warnings": []
+  },
+  "results": [
+    {
+      "name": "max_in_middle",
+      "input": {
+        "numbers": [
+          3,
+          1,
+          4
+        ]
+      },
+      "expected": 4,
+      "actual": 4,
+      "status": "pass",
+      "error": null,
+      "stderr": "",
+      "duration_s": 0.047,
+      "diff": ""
+    },
+    {
+      "name": "all_negative",
+      "input": {
+        "numbers": [
+          -5,
+          -2,
+          -9
+        ]
+      },
+      "expected": -2,
+      "actual": -2,
+      "status": "pass",
+      "error": null,
+      "stderr": "",
+      "duration_s": 0.044,
+      "diff": ""
+    },
+    {
+      "name": "single_element",
+      "input": {
+        "numbers": [
+          7
+        ]
+      },
+      "expected": 7,
+      "actual": 7,
+      "status": "pass",
+      "error": null,
+      "stderr": "",
+      "duration_s": 0.043,
+      "diff": ""
+    },
+    {
+      "name": "max_at_end",
+      "input": {
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "expected": 5,
+      "actual": 5,
+      "status": "pass",
+      "error": null,
+      "stderr": "",
+      "duration_s": 0.044,
+      "diff": ""
+    },
+    {
+      "name": "max_at_end_big",
+      "input": {
+        "numbers": [
+          10,
+          20,
+          30
+        ]
+      },
+      "expected": 30,
+      "actual": 30,
+      "status": "pass",
+      "error": null,
+      "stderr": "",
+      "duration_s": 0.047,
+      "diff": ""
+    },
+    {
+      "name": "empty_list",
+      "input": {
+        "numbers": []
+      },
+      "expected": null,
+      "actual": null,
+      "status": "pass",
+      "error": null,
+      "stderr": "",
+      "duration_s": 0.045,
+      "diff": ""
+    }
+  ]
+}

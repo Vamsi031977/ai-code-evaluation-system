@@ -1,0 +1,12 @@
+services:
+  code-eval:
+    build: .
+    volumes:
+      # Mount the project so reports and solutions are visible on the host.
+      - .:/app
+    # Runs the test suite by default; override with `docker compose run`
+    # to evaluate a solution, e.g.:
+    #   docker compose run --rm code-eval python -m src.cli evaluate \
+    #     examples/correct_solution.py --tests examples/sample_tests.json \
+    #     --format md --output report.md
+    command: python -m pytest -q
